@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>
+            Classes in JS
+        </title>
+    </head>
+    <body>
+        <h1 style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;color:brown">
+            CLASSES IN JS
+        </h1>
+        <p id="student1"></p>
+        <p id="student2"></p>
+        <script>
+            // class
+            class student{
+                constructor(name,year,grade){
+                    this.name = name;
+                    this.year = year;
+                    this.grade = grade;
+                }
+                //age method
+                age() {
+                    let date = new Date();
+                    return date.getFullYear() - this.year;
+                }
+            }
+            // student 1
+            const student1 = new student("Riya",2014,"Seven(7)");
+            document.getElementById("student1").innerHTML = 
+            "My name is" + student1.name + ". I born in " + student1.year +
+            ". I read in grade " + student1.grade + ". I am " + student1.age() + "years old."
+            // student 2
+              const student2 = new student("Tania",2012,"Eight(8)");
+            document.getElementById("student2").innerHTML = 
+            "My name is" + student2.name + ". I born in " + student2.year +
+            ". I read in grade " + student2.grade + "I am " + student2.age() + "years old."
+        </script>
+    </body>
+</html>
